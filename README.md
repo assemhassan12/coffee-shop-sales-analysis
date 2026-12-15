@@ -75,5 +75,4 @@ This end-to-end data analytics project explores transaction-level point-of-sale 
 * `busiest_hours.png` — Page 3: Hourly traffic comparison across Astoria, Hell's Kitchen, and Lower Manhattan.
 * `highest_revenue_items.png` — Page 4: Top 10 menu items generating the highest total revenue.
 * `lowest_revenue_items.png` — Page 5: Bottom 10 slowest-moving products by unit quantity sold.
-* `maven_roasters_dashboard.pbix` — Interactive Power BI Desktop report file.
 * `dashboard_screenshot.png` — High-resolution export of the Power BI dashboard visuals.
